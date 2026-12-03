@@ -1,0 +1,26 @@
+{
+  "code": "068511",
+  "title": "ที่ดินเปล่า 121 ตร.ว. ซอยร่วมมิตรพัฒนา วัชรพล",
+  "subtitle": "ซ.ร่วมมิตรพัฒนา 6 แยก 6-5  |  ใกล้ทางด่วน รถไฟฟ้าสีชมพู",
+  "highlight": "แปลงสวย หน้ากว้าง 22 ม. ทำเลวัชรพล–รามอินทรา",
+  "property_type": "ที่ดินเปล่า",
+  "property_for": "ขาย",
+  "location": "บางเขน กรุงเทพฯ",
+  "price_sale": 3872000,
+  "price_rent": null,
+  "beds": null,
+  "baths": null,
+  "area_sqm": null,
+  "land_sqw": 121,
+  "parking": null,
+  "agent_name": "นางสาวรุ่งนภา ศาสนะ",
+  "nickname": "ออย",
+  "phone": "(088) 951-5999",
+  "agent_photo": "config/sample_media/jl_068511/agent.jpg",
+  "photos": [
+    "config/sample_media/jl_068511/photo1.jpg",
+    "config/sample_media/jl_068511/photo2.jpg",
+    "config/sample_media/jl_068511/photo3.jpg"
+  ],
+  "url": "https://www.greenwayproperty.co.th/property/068511/"
+}

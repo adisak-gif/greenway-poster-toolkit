@@ -1,0 +1,14 @@
+[
+  {
+    "cc": "CC00127",
+    "listing": "038072",
+    "property_type": "ทาวน์เฮ้าส์",
+    "location": "หมู่บ้านเดอะทรัสต์ราชพฤกษ์รัตนาธิเบศร์ : ซอย 4 ถนนราชพฤกษ์",
+    "agent_name": "นายศุภโชค  ฟักแก้ว",
+    "nickname": "บิ๊ก",
+    "phone": "(094) 324-6287",
+    "agent_photo": "config/sample_media/js_CC00127/agent.png",
+    "property_photo": "config/sample_media/js_CC00127/property.jpg",
+    "sold_date": "2026-11-27"
+  }
+]

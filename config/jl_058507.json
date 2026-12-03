@@ -1,0 +1,27 @@
+[
+  {
+    "code": "058507",
+    "title": "คอนโด Tempo Quad สะพานใหม่",
+    "subtitle": "Tempo Quad Saphanmai  |  ใกล้ BTS สายหยุด 250 ม.",
+    "highlight": "ราคาดีสุดในโครงการ ชั้น 3 พร้อมอยู่",
+    "property_type": "คอนโด",
+    "property_for": "ขาย",
+    "location": "บางเขน กรุงเทพฯ",
+    "price_sale": 1690000,
+    "beds": 1,
+    "baths": 1,
+    "area_sqm": 28.15,
+    "floor": 3,
+    "parking": 1,
+    "photos": [
+      "config/sample_media/jl_058507/photo1.jpg",
+      "config/sample_media/jl_058507/photo2.jpg",
+      "config/sample_media/jl_058507/photo3.jpg"
+    ],
+    "agent_name": "นางสาวนันทิชา กิตติอุดม",
+    "nickname": "โดนัท",
+    "phone": "(094) 635-9564",
+    "agent_photo": "config/sample_media/jl_058507/agent.jpg",
+    "url": "https://www.greenwayproperty.co.th/property/058507/"
+  }
+]

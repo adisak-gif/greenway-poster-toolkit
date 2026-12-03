@@ -1,0 +1,28 @@
+{
+  "code": "018536",
+  "title": "บ้านเดี่ยวมัณฑิกา เอกชัย–บางบอน 3",
+  "subtitle": "บ้านหลังมุม 121 ตร.ว. ติดถนนเมน 2 ด้าน",
+  "highlight": "บ้านหลังมุม ต่อเติมห้องเก็บของ + โรงจอดรถ 4–5 คัน",
+  "headline": "ขายบ้านเดี่ยวมัณฑิกาเอกชัย บางบอน3ซ.1 บ้านหลังมุม 121 ตร.ว.",
+  "property_type": "บ้านเดี่ยว",
+  "property_for": "ขาย",
+  "location": "บางบอน กรุงเทพฯ",
+  "price_sale": 5700000,
+  "price_rent": null,
+  "beds": 4,
+  "baths": 2,
+  "area_sqm": 210,
+  "land_sqw": 121,
+  "floor": 2,
+  "parking": 5,
+  "agent_name": "นายอนุชา",
+  "nickname": "บอย",
+  "phone": "(086) 341-2387",
+  "agent_photo": "config/sample_media/jl_018536/agent.jpg",
+  "photos": [
+    "config/sample_media/jl_018536/w_1.jpg",
+    "config/sample_media/jl_018536/w_2.jpg",
+    "config/sample_media/jl_018536/w_3.jpg"
+  ],
+  "url": "https://www.greenwayproperty.co.th/property/018536/"
+}
