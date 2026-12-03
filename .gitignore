@@ -1,0 +1,6 @@
+cache/
+out/
+__pycache__/
+*.pyc
+# วันเกิดตัวแทน ห้ามขึ้นที่เก็บสาธารณะ
+config/hbd_agents_*.json

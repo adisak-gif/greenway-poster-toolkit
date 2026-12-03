@@ -1,0 +1,10 @@
+# Python packages imported by the JL / JS / HBD poster scripts.
+# Minimum versions (tested 2026-12-03 in a Linux cloud workspace). Exact pins conflicted, so ranges are used.
+Pillow>=12            # needs RAQM for Thai text (libraqm / libharfbuzz / libfribidi)
+qrcode>=8
+opencv-python-headless>=4.9
+numpy>=2
+pyzbar>=0.1.9         # optional: needs system libzbar0; verify_qr falls back to OpenCV + zxing-cpp
+rembg>=2.0.85         # background removal; model chosen in scripts/toolkit_paths.py (POSTER_REMBG_MODEL)
+onnxruntime>=1.20
+zxing-cpp>=3
